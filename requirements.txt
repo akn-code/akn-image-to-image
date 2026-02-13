@@ -1,0 +1,11 @@
+diffusers
+transformers
+accelerate
+torch
+torchvision
+Pillow
+sentencepiece
+protobuf
+imageio[ffmpeg]
+imageio-ffmpeg
+opencv-python
